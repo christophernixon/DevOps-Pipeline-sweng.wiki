@@ -15,6 +15,7 @@ That's the idea, in practise these should be the steps for actual development:
 1) When adding a new bit of code, where 'feature_branch' is whatever you want to call the new branch.
 
 ```
+git pull
 git checkout develop
 git checkout -b feature_branch
 ```
