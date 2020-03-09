@@ -15,6 +15,8 @@ For Windows:
 4) Login to the IBMcloud CLI: `ibmcloud login`. This will require the email and password used to set up the account.  
 5) Run the following command from the root of our project:
 ```
-docker run -v ${PWD}:/app --rm -d registry.eu-gb.bluemix.net/sweng_devops/test_deploy:1
+docker run -v ${PWD}:/app --rm registry.eu-gb.bluemix.net/sweng_devops/test_deploy:1
 ```
 This pulls the docker image called `test_deploy` from the _Container Registry_ `sweng_devops`, removes the container when it stops running: `--rm`, and starts the container. 
+
+A `-d` option can be added after the `--rm` to run the container in 'detached' mode, so you will still have control over the terminal.
